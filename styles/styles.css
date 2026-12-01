@@ -330,6 +330,12 @@ button[type="submit"]:hover {
     margin-top: 10px;
 }
 
+.row .col-md-6 .p-info {
+    font-size: 14px;
+    color: #8A8A8A;
+    text-align: end;
+}
+
 .row .col-md-6 ul {}
 
 .row .col-md-6 ul li {
