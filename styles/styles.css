@@ -74,6 +74,11 @@ p {
     font-size: 18px;
 }
 
+.p-info-index {
+    padding-left: 20px;
+    color: grey;
+}
+
 /* List */
 ul,
 li,
@@ -275,6 +280,28 @@ button[type="submit"]:hover {
     padding: 10px !important;
 }
 
+.row-3 {
+    margin: 20px auto 0;
+    padding: 15px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.row-3 .container-img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Slide 5 imagenes */
+.row-3 .container-img .slide-img {
+    width: 60%;
+    height: 150%;
+    object-fit: cover;
+    padding: 20px 0px;
+
+}
+
 .row .col-md-8 {
     /* No modificar padding */
     padding: 1px 10px 0 0 !important;
@@ -334,6 +361,7 @@ button[type="submit"]:hover {
     font-size: 14px;
     color: #8A8A8A;
     text-align: end;
+    margin-bottom: 22px;
 }
 
 .row .col-md-6 ul {}
