@@ -83,16 +83,26 @@
                     <p>Product Card del catálogo de TecnoCafé.</p>
                     <pre class="code-example">
                         <code>
-/* Contenedor Card */
+/* Contenedor Producto */
 .producto-card {
-    background-color: #FFFFFF;
-    border: 1px solid #EAEAEA;
-    border-radius: 16px;
-    padding: 16px;
+    box-sizing: border-box;
+
+    /* Auto layout */
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    align-items: center;
+    padding: 0px;
+    gap: 14px;
+
+    position: absolute;
+    width: 155px;
+    height: 178px;
+    left: 8px;
+    top: 227px;
+
+    background: #FFFFFF;
+    border: 1px solid #EDEDEB;
+    border-radius: 11px;
 }
                         </code>
                     </pre>
@@ -118,12 +128,19 @@
                     </div>
                 </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-4 p-3">
                 <div class="container-img">
-                    <img src="images/screenshot_slide9.png" class="slide-img"
+                    <img src="images/product-card.jpg" class="slide-img"
                         alt="Tarjeta del producto Croissant con imagen, precio y botón de añadir al carrito" />
                     <div class="container-img-info">
                         <p>Component Product Card</p>
+                    </div>
+                </div>
+                <div class="container-img">
+                    <img src="images/product-card-1.jpg" class="slide-img"
+                        alt="Pantalla de carrito en Figma mostrando el mensaje de error cuando el horario de recogida no está disponible" />
+                    <div class="container-img-info">
+                        <p>Product Card 2</p>
                     </div>
                 </div>
             </div>

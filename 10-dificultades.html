@@ -92,10 +92,10 @@
                         <h4>Qué falló y cómo lo resolvimos</h4>
                         <ul>
                             <li><strong>Error de usabilidad:</strong> pulsar «Continuar al pago» sin elegir hora
-                                bloqueaba el paso sin aviso claro. <em>Solución:</em> añadimos alerta roja y validación
-                                de franja horaria.</li>
+                                creaba un fallo de flujo <em>Solución:</em> añadimos manejo de errores y validación.
+                            </li>
                             <li><strong>Rutas en HTML:</strong> imágenes y enlaces rotos al mover el proyecto.
-                                <em>Solución:</em> estandarizamos rutas relativas y nombres en minúsculas sin tildes.
+                                <em>Solución:</em> establecer rutas relativas.
                             </li>
                         </ul>
                     </div>
@@ -110,9 +110,9 @@
                     </div>
                 </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-4 second">
                 <div class="container-img">
-                    <img src="images/screenshot_slide10.png" class="slide-img"
+                    <img src="images/screenshot_slide10.jpg" class="slide-img"
                         alt="Pantalla de carrito en Figma mostrando el mensaje de error cuando el horario de recogida no está disponible" />
                     <div class="container-img-info">
                         <p>Estado de error detectado y resuelto</p>

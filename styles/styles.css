@@ -270,7 +270,7 @@ button[type="submit"]:hover {
     background-color: rgb(228, 228, 228);
     margin: 0 !important;
     border-radius: 5px;
-    padding: 15px;
+    padding: 30px;
     border: 1px solid rgba(183, 183, 183, 0.658);
 }
 
@@ -281,8 +281,6 @@ button[type="submit"]:hover {
 }
 
 .row-3 {
-    margin: 20px auto 0;
-    padding: 15px;
     display: flex;
     justify-content: space-evenly;
 }
@@ -394,6 +392,35 @@ button[type="submit"]:hover {
     margin: 0;
     justify-self: stretch;
 }
+
+/* slide 6 reducir imagen  */
+.row .col-md-4.second .container-img {
+    width: 60%;
+    margin: 10px auto;
+    justify-self: center;
+}
+
+.row .col-md-4.second .slide-img-2 {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* slide 9 reducir imagen  */
+.row .col-md-4.third .container-img {
+    width: 40%;
+    margin: 10px auto;
+    justify-self: center;
+}
+
+.row .col-md-4.third .slide-img-2 {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
 
 /* Images */
 /*
