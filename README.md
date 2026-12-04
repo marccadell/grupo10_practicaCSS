@@ -15,9 +15,9 @@ Este repositorio contiene la presentación final de la asignatura de Interficies
 | Centro                    | TecnoCampus                                   |
 | Grupo                     | 10                                            |
 | Actividad                 | Práctica 4: presentación del proyecto con CSS |
-| Entrega                   | 1 de diciembre de 2026                        |
+| Entrega                   | 2 de diciembre de 2026                        |
 | Duración de la exposición | 10 minutos por grupo                          |
-| Peso de la práctica       | 20 % de A02                                   |
+| Peso de la práctica       | 20 %                                          |
 
 **Integrantes:** Marc Adell, Laia Brugarolas y Roger Buendía.
 
@@ -170,7 +170,7 @@ cd grupo10_practicaCSS
 
 Abrir `index.html` en el navegador o utilizar la extensión Live Server de Visual Studio Code.:
 
-Acceder a `http://localhost:8000/`. Los botones numerados permiten acceder directamente a cualquier diapositiva, mientras que los botones inferiores permiten avanzar o retroceder.
+Acceder a `http://localhost:(Puerto que tengas habilitado)/`. Los botones numerados permiten acceder directamente a cualquier diapositiva, mientras que los botones inferiores permiten avanzar o retroceder.
 
 ## 7. Requisitos técnicos y revisión de entrega
 
