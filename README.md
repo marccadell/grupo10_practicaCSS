@@ -170,10 +170,6 @@ cd grupo10_practicaCSS
 
 Abrir `index.html` en el navegador o utilizar la extensión Live Server de Visual Studio Code.:
 
-```bash
-python -m http.server 8000
-```
-
 Acceder a `http://localhost:8000/`. Los botones numerados permiten acceder directamente a cualquier diapositiva, mientras que los botones inferiores permiten avanzar o retroceder.
 
 ## 7. Requisitos técnicos y revisión de entrega
